@@ -18,7 +18,7 @@ export default function MineralPulseDashboard() {
     const saved = localStorage.getItem('mineralpulse_pro');
     if (saved === 'true') setIsPro(true);
 
-    async function fetchAlerts() {
+  async function fetchAlerts() {
       const url = process.env.NEXT_PUBLIC_SUPABASE_URL;
       const key = process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY;
       try {
